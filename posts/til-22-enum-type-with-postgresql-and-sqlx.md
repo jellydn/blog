@@ -1,25 +1,20 @@
 ---
+author: Dung Huynh
 date: "10/23/2021 1:06 AM +0800"
+hero_image: /static/til.jpeg
+title: "#TIL 22 - Enum Type with PostgreSQL and sqlx"
+description: Implement Scan and Value for PostgreSQL enum arrays in Go with lib/pq
 tag:
   - go
   - sqlx
   - enum type
-author: Dung Huynh
-hero_image: /static/til.jpeg
-title: "#TIL 22 - Enum Type with PostgreSQL and sqlx"
-description: "Implement Scan and Value for PostgreSQL enum arrays in Go with lib/pq"
-_template: post
 ---
 
-## What
+Today I learned how to read and write PostgreSQL enum arrays in Go with sqlx. PostgreSQL returns them in its array text format, which includes quoting and escaping rules.
 
-Implement custom `Scan` and `Value` methods so sqlx can read and write PostgreSQL enum arrays in Go.
+## Implement Scan and Value
 
-## Why
-
-PostgreSQL returns enum arrays in its array text format, which includes quoting and escaping rules. Delegate that format to `lib/pq` instead of splitting on commas, then convert between `[]string` and your enum type.
-
-## How
+Delegate that format to `lib/pq` instead of splitting on commas, then convert between `[]string` and your enum type:
 
 ```go
 import (
@@ -56,3 +51,7 @@ func (ps ProjectSectors) Value() (driver.Value, error) {
     return values.Value()
 }
 ```
+
+## Key takeaway
+
+`pq.StringArray` handles the PostgreSQL array text format, so the custom methods only need to convert between `[]string` and the enum type.

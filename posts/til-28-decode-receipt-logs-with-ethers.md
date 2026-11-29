@@ -1,24 +1,19 @@
 ---
+author: Dung Huynh
 date: "07/15/2022 11:27 PM +0800"
+hero_image: /static/til.jpeg
+title: "#TIL 28 - Decode receipt logs with ethers"
+description: Decode Ethereum transaction receipt event logs with ethers.js Interface.parseLog
 tag:
   - tx receipt
   - abi decoder
-author: Dung Huynh
-hero_image: /static/til.jpeg
-title: "#TIL 28 - Decode receipt logs with ethers"
-description: "Decode Ethereum transaction receipt event logs with ethers.js Interface.parseLog"
-_template: post
 ---
 
-## What
+Today I learned how to turn Ethereum receipt logs into named events with `Interface.parseLog`. Receipt logs store topics and data as raw bytes, so the ABI is what gives me event names and arguments.
 
-Decode hex-encoded event logs from an Ethereum transaction receipt using your contract ABI.
+## Decode by contract address
 
-## Why
-
-Receipt logs store topics and data as raw bytes — you can't read event names or arguments without the ABI. `Interface.parseLog` matches topic0 to the event signature and decodes the remaining fields into typed JavaScript values.
-
-## How
+`parseLog` matches topic0 to the event signature and decodes the remaining fields into typed JavaScript values:
 
 ```typescript
 import { ethers } from "ethers";
@@ -34,3 +29,7 @@ function decodeLogs(logs: Log[], contractAddress: string) {
     .filter(Boolean);
 }
 ```
+
+## Key takeaway
+
+Filter the logs by contract address first, then let the ABI decode them. Without the ABI, the topics and data stay unreadable bytes.

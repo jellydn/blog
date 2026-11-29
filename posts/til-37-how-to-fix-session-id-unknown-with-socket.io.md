@@ -1,24 +1,21 @@
 ---
-date: "02/23/2023 7:19 PM +0800"
-tag:
-  - Session ID unknown
-  - socket.io
 author: Dung Huynh
+date: "02/23/2023 7:19 PM +0800"
 hero_image: /static/til.jpeg
 title: "#TIL 37 - How to fix Session ID unknown with socket.io"
-description: "Fix Socket.io Session ID unknown in multi-server setups by forcing websocket transport only"
-_template: post
+description: Fix Socket.io Session ID unknown in multi-server setups by forcing websocket transport only
+tag:
+  - session id unknown
+  - socket.io
 ---
 
-## What
+Today I learned why Socket.io can report "Session ID unknown" behind a load balancer with multiple server instances. HTTP long-polling sends separate requests that can land on different nodes.
 
-Fix "Session ID unknown" errors when Socket.io runs behind a load balancer with multiple server instances.
+## Why sessions disappear
 
-## Why
+Each node maintains its own session store, so the second request finds no matching session ID.
 
-HTTP long-polling sends separate requests that can land on different nodes — each node maintains its own session store, so the second request finds no matching session ID. Restricting transport to `websocket` keeps a persistent connection on one node, eliminating the need for sticky sessions.
-
-## How
+## Force WebSockets
 
 Disable HTTP long-polling, use WebSockets only:
 
@@ -29,6 +26,10 @@ const socket = io({
 });
 ```
 
-WebSockets maintain persistent connection, eliminating the need for sticky sessions.
+Restricting transport to `websocket` keeps a persistent connection on one node, eliminating the need for sticky sessions.
 
 [Reference](https://socket.io/docs/v4/using-multiple-nodes/)
+
+## Key takeaway
+
+A persistent WebSocket connection avoids the per-node session store problem. I do not need sticky sessions when every socket stays on one node.

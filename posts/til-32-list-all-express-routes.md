@@ -1,24 +1,19 @@
 ---
+author: Dung Huynh
 date: "10/09/2022 3:07 PM +0800"
+hero_image: /static/til.jpeg
+title: "#TIL 32 - List all express routes"
+description: Inspect registered Express routes by walking the internal router stack
 tag:
   - nodejs
   - expressjs
-author: Dung Huynh
-hero_image: /static/til.jpeg
-title: "#TIL 32 - List all express routes"
-description: "Inspect registered Express routes by walking the internal router stack"
-_template: post
 ---
 
-## What
+Today I learned how to print the routes registered in an Express app. Express has no public route-listing API, so I walk the internal router stack.
 
-Print HTTP methods and paths from an Express application's internal router stack.
+## Walk the router stack
 
-## Why
-
-Express has no public route-listing API. Walking the internal router stack recursively can turn route layers and nested routers into readable `GET /users` lines for debugging. Express 4 exposes `_router`, while newer versions may expose `router`; because both are private internals, verify this helper when upgrading Express.
-
-## How
+The helper turns route layers and nested routers into readable `GET /users` lines for debugging:
 
 ```typescript
 import { Application } from "express";
@@ -60,3 +55,11 @@ export function getRoutes(app: Application): string[] {
 const allRoutes = getRoutes(app);
 console.log(allRoutes);
 ```
+
+## Caveats
+
+Express 4 exposes `_router`, while newer versions may expose `router`. Because both are private internals, verify this helper when upgrading Express.
+
+## Key takeaway
+
+This is a debugging aid, not a stable API. It prints HTTP methods and paths from the internal stack, and it needs a check after any Express upgrade.

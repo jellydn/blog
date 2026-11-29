@@ -1,23 +1,19 @@
 ---
-date: "10/08/2020 12:06 PM +0800"
-tag:
-  - Typescript
-  - TS-Node
 author: Dung Huynh
-hero_image: "/static/til.jpeg"
+date: "10/08/2020 12:06 PM +0800"
+hero_image: /static/til.jpeg
 title: "#TIL 7 - Use tsconfig.json for ts-node"
 description: "Override ts-node compiler options like module: commonjs inside tsconfig.json"
+tag:
+  - typescript
+  - ts-node
 ---
 
-## What
+Today I learned that ts-node reads runtime-specific compiler overrides from a `ts-node` section in `tsconfig.json`. My build can target ES modules while ts-node needs CommonJS to execute scripts with `require()`.
 
-Add a `ts-node` section to your existing `tsconfig.json` with runtime-specific compiler overrides.
+## Keep one config file
 
-## Why
-
-Your build may target ES modules while ts-node needs CommonJS to execute scripts with `require()`. Putting overrides in `tsconfig.json` keeps one config file instead of passing flags on every ts-node invocation.
-
-## How
+Putting overrides in `tsconfig.json` keeps one config file instead of passing flags on every ts-node invocation.
 
 ```json
 {
@@ -31,3 +27,7 @@ Your build may target ES modules while ts-node needs CommonJS to execute scripts
   }
 }
 ```
+
+## Key takeaway
+
+Set `"module": "commonjs"` under the `ts-node` key when scripts must run with `require()`, without changing the build target.

@@ -1,25 +1,20 @@
 ---
-date: "09/01/2020 6:10 PM +0800"
-tag:
-  - AWS
-  - AWS Cognito
-  - CLI
 author: Dung Huynh
+date: "09/01/2020 6:10 PM +0800"
 hero_image: /static/til.jpeg
 title: "#TIL 6 - Delete all users from AWS Cognito"
-description: "Bulk-delete every user in an AWS Cognito user pool with the CLI and jq"
-_template: post
+description: Bulk-delete every user in an AWS Cognito user pool with the CLI and jq
+tag:
+  - aws
+  - aws cognito
+  - cli
 ---
 
-## What
+Today I learned how to delete every user in an AWS Cognito user pool with the AWS CLI. Cognito has no "delete all users" button.
 
-Delete every user in an AWS Cognito user pool using the AWS CLI.
+## Delete the users
 
-## Why
-
-Cognito has no "delete all users" button. After integration tests, the AWS CLI can auto-paginate `list-users` and pipe every username into `admin-delete-user`. Preview the usernames first and run this only against the intended test pool because deletion cannot be undone.
-
-## How
+The CLI auto-paginates `list-users`, so I can pipe every username into `admin-delete-user`. Preview the usernames first and run this only against the intended test pool because deletion cannot be undone.
 
 ```sh
 aws cognito-idp list-users --user-pool-id POOL_ID \
@@ -30,3 +25,7 @@ aws cognito-idp list-users --user-pool-id POOL_ID \
         --username "$uname"
     done
 ```
+
+## Key takeaway
+
+`list-users` plus `admin-delete-user` clears a test pool, but the deletion cannot be undone, so confirm the `--user-pool-id` first.

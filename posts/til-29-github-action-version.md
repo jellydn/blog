@@ -1,23 +1,19 @@
 ---
+author: Dung Huynh
 date: "07/25/2022 11:27 AM +0800"
+hero_image: /static/til.jpeg
+title: "#TIL 29 - Git version"
+description: Auto-generate semantic versions from git history in GitHub Actions with codacy/git-version
 tag:
   - github action
   - semver
-author: Dung Huynh
-hero_image: "/static/til.jpeg"
-title: "#TIL 29 - Git version"
-description: "Auto-generate semantic versions from git history in GitHub Actions with codacy/git-version"
 ---
 
-## What
+Today I learned how to generate a semantic version from git history inside a GitHub Actions workflow. Manual version bumps drift from actual releases.
 
-Generate a semantic version string from your git commit history inside a GitHub Actions workflow.
+## Generate the version in CI
 
-## Why
-
-Manual version bumps drift from actual releases. The `codacy/git-version` action reads tags and conventional commits to produce a semver string you can tag artifacts or Docker images with on every push.
-
-## How
+The `codacy/git-version` action reads tags and conventional commits and produces a semver string for artifacts or Docker images on every push:
 
 ```yaml
 name: Git Version
@@ -38,3 +34,7 @@ jobs:
 
       - run: echo "${{ steps.version.outputs.version }}"
 ```
+
+## Key takeaway
+
+With `fetch-depth: 0`, the action sees the full history it needs to read tags and commits. I can tag each push with the version it outputs.

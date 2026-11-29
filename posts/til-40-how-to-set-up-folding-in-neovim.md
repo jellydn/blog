@@ -1,29 +1,20 @@
 ---
+author: Dung Huynh
 date: "04/11/2023 9:08 PM +0800"
+hero_image: /static/til.jpeg
+title: "#TIL 40 - How to Set Up Folding in Neovim"
+description: Set up Treesitter-based code folding in Neovim with nvim-ufo and fold-preview.nvim
 tag:
   - neovim
   - nvim
   - folding
   - ufo
   - preview
-author: Dung Huynh
-hero_image: /static/til.jpeg
-title: "TIL #40 - How to Set Up Folding in Neovim"
-description: "Set up Treesitter-based code folding in Neovim with nvim-ufo and fold-preview.nvim"
-_template: post
 ---
 
-## What
+Today I learned how to set up Treesitter-aware folding in Neovim with nvim-ufo and a fold preview popup. Neovim supports several built-in fold methods, including manual, indent, expression, marker, and syntax folding. nvim-ufo adds Treesitter and indent providers, while fold-preview.nvim shows hidden lines in a popup before I expand a fold.
 
-Configure fast, Treesitter-aware code folding in Neovim with nvim-ufo and a fold preview popup.
-
-## Why
-
-Neovim supports several built-in fold methods, including manual, indent, expression, marker, and syntax folding. nvim-ufo adds convenient Treesitter and indent providers, while fold-preview.nvim shows hidden lines in a popup before you expand a fold.
-
-## How
-
-**1. Set options:**
+## Set the fold options
 
 ```lua
 vim.o.foldcolumn = "1"
@@ -32,7 +23,9 @@ vim.o.foldenable = true
 vim.o.fillchars = [[eob: ,fold: ,foldopen:,foldsep: ,foldclose:]]
 ```
 
-**2. Install plugins (with lazy.nvim):**
+## Install the plugins
+
+With lazy.nvim:
 
 ```lua
 {
@@ -49,4 +42,10 @@ vim.o.fillchars = [[eob: ,fold: ,foldopen:,foldsep: ,foldclose:]]
 { "anuvyklack/fold-preview.nvim", dependencies = "anuvyklack/keymap-amend.nvim" }
 ```
 
+## Preview a closed fold
+
 Press `h` on closed fold to preview, press again to open.
+
+## Key takeaway
+
+nvim-ufo handles Treesitter and indent folding, and fold-preview.nvim shows what is inside before I expand it. The popup makes folded code easier to scan.

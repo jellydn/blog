@@ -1,23 +1,18 @@
 ---
-date: "07/06/2022 3:25 PM +0800"
-tag:
-  - brew
 author: Dung Huynh
+date: "07/06/2022 3:25 PM +0800"
 hero_image: /static/til.jpeg
 title: "#TIL 27 - Install Homebrew manually"
-description: "Install Homebrew to a local directory without sudo on restricted servers"
-_template: post
+description: Install Homebrew to a local directory without sudo on restricted servers
+tag:
+  - brew
 ---
 
-## What
+Today I learned how to install Homebrew without sudo when I only control my home directory. The default installer writes to `/usr/local` and needs admin rights.
 
-Install Homebrew into a local directory when you don't have sudo access.
+## Install into a local directory
 
-## Why
-
-The default Homebrew installer writes to `/usr/local` and needs admin rights. Cloning the brew repo into your home folder and adding `eval "$(brew shellenv)"` to your shell gives you the same package manager without touching system paths.
-
-## How
+I clone the brew repo into a local folder and load its environment:
 
 ```sh
 # Clone Homebrew
@@ -30,3 +25,9 @@ eval "$(homebrew/bin/brew shellenv)"
 brew update --force --quiet
 chmod -R go-w "$(brew --prefix)/share/zsh"
 ```
+
+Adding `eval "$(brew shellenv)"` to my shell gives me the same package manager without touching system paths.
+
+## Key takeaway
+
+A local clone works around the missing sudo access. Keep the `eval "$(brew shellenv)"` line in the shell so the local install is ready to use.

@@ -1,32 +1,27 @@
 ---
+author: Dung Huynh
 date: "01/03/2023 11:41 PM +0800"
+hero_image: /static/til.jpeg
+title: "#TIL 36 - Github Copilot with NvChad/Nvim"
+description: Install and configure github/copilot.vim in Neovim with custom Ctrl-j/k/l keybindings
 tag:
   - nvim
   - github copilot
-author: Dung Huynh
-hero_image: /static/til.jpeg
-title: "#TIL 36 - Github Copilot with NvChad/Nvim"
-description: "Install and configure github/copilot.vim in Neovim with custom Ctrl-j/k/l keybindings"
-_template: post
 ---
 
-## What
+Today I learned how to install `github/copilot.vim` in Neovim and take over its default keybindings. The Tab defaults conflict with snippet expanders in NvChad, so I map accept and cycle to `<C-j>`/`<C-k>`/`<C-l>`.
 
-Install GitHub Copilot in Neovim and map custom keybindings for accepting and cycling suggestions.
+## Install the plugin
 
-## Why
-
-The official `copilot.vim` plugin ships with Tab-based defaults that conflict with snippet expanders in NvChad. Setting `copilot_assume_mapped = true` and binding `<C-j>`/`<C-k>`/`<C-l>` gives you explicit control over suggestion navigation.
-
-## How
-
-**1. Install plugin** (with packer/vim-plug):
+With packer/vim-plug:
 
 ```lua
 use { "github/copilot.vim" }
 ```
 
-**2. Add to init.lua:**
+## Bind the suggestion keys
+
+Add this to init.lua:
 
 ```lua
 -- Prevent default mappings
@@ -38,8 +33,14 @@ vim.keymap.set("i", "<C-k>", "<Plug>(copilot-previous)", { nowait = true })
 vim.keymap.set("i", "<C-l>", "<Plug>(copilot-suggest)", { nowait = true })
 ```
 
-**3. Authenticate:**
+Setting `copilot_assume_mapped = true` and binding `<C-j>`/`<C-k>`/`<C-l>` gives me explicit control over suggestion navigation.
+
+## Authenticate
 
 ```vim
 :Copilot setup
 ```
+
+## Key takeaway
+
+Copilot fits NvChad once I disable the default mappings and set my own insert-mode keys. Setup still ends with `:Copilot setup`.
