@@ -13,7 +13,7 @@ tag:
 
 Today I learned that [Puck](https://ampcode.com/docs/puck) is Amp's personal meta-agent. The detail that matters: it has no orb. It cannot run code. It works through connected tools and delegates execution to agents. That makes it the filesystem-less orchestrator [Joey Kudish asks Spaces to become](https://x.com/i/article/2126129855054184448).
 
-Amp launched Puck on 20 July 2026 as "your new meta-agent, your Amp helper". It is still an experiment.
+Amp launched [Puck](https://ampcode.com/news/meet-puck) on 20 July 2026 as "your new meta-agent, your Amp helper". It is still an experiment. I [asked on X](https://x.com/jellydn/status/2127056039480873066) how it differs from Spaces; the docs give a hard line — the orb.
 
 ## What Puck does
 
@@ -41,12 +41,10 @@ Since July, Puck has gained voice calls (18 Aug), MCP access in and out (19 Aug,
 | Best for    | Quick asks, launching agents    | Directing many workstreams with a team                     |
 | Credentials | Mine                            | Space acts as its owner; threads use their owner's account |
 
-## The read
+## Key takeaway
 
 No orb means no execution. Puck cannot run a script, test a change, or drive a build. Skills are read-only. Slack DMs are invisible to it.
 
-Puck is fast and personal but cannot touch a machine. Spaces can execute and are multiplayer, but spin an orb for almost everything. The missing product is the merge: direct tools inside a shared room. That answers ask #1 in Kudish's article without inventing anything.
+Puck is fast and personal but cannot touch a machine. [Spaces](https://ampcode.com/news/spaces) can execute and are multiplayer, but spin an orb for almost everything. The missing product is the merge: direct tools inside a shared room. That answers ask #1 in Kudish's article without inventing anything.
 
 Try it: open ampcode.com, press `Ctrl+/`, ask "check my active threads and tell me which ones need input."
-
-Sources: [Meet Puck](https://ampcode.com/news/meet-puck), [Spaces](https://ampcode.com/news/spaces), [my question on X](https://x.com/jellydn/status/2127056039480873066).
