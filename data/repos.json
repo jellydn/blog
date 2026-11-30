@@ -79,7 +79,7 @@
                 "url": "https://github.com/jellydn/tiny-coding-agent",
                 "homepage": "",
                 "stars": 15,
-                "forks": 2,
+                "forks": 3,
                 "language": "TypeScript",
                 "topics": [
                     "agentic-ai",
@@ -264,7 +264,7 @@
                 "url": "https://github.com/jellydn/awesome-ai-agent-orchestrators",
                 "homepage": "",
                 "stars": 1,
-                "forks": 1,
+                "forks": 2,
                 "language": "",
                 "topics": [],
                 "updated_at": "2026-11-09T00:46:30Z"
@@ -589,7 +589,7 @@
                 "url": "https://github.com/jellydn/typescript-tips",
                 "homepage": "https://jellydn.github.io/typescript-tips/",
                 "stars": 440,
-                "forks": 86,
+                "forks": 87,
                 "language": "",
                 "topics": [
                     "awesome-list",
