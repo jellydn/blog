@@ -572,7 +572,7 @@
                 "description": "Your ultimate guide to setting up Zed with Vim mode, tailored settings, and key bindings for a seamless coding experience",
                 "url": "https://github.com/jellydn/zed-101-setup",
                 "homepage": "https://itman.fyi",
-                "stars": 1474,
+                "stars": 1475,
                 "forks": 30,
                 "language": "TypeScript",
                 "topics": [
@@ -580,7 +580,7 @@
                     "hacktoberfest",
                     "zed"
                 ],
-                "updated_at": "2026-11-29T05:33:44Z"
+                "updated_at": "2026-12-02T21:37:05Z"
             },
             {
                 "name": "typescript-tips",
@@ -3201,7 +3201,7 @@
                 "description": "A minimal, standalone Neovim 0.11+ terminal",
                 "url": "https://github.com/jellydn/tiny-term.nvim",
                 "homepage": "",
-                "stars": 8,
+                "stars": 7,
                 "forks": 0,
                 "language": "Lua",
                 "topics": [
@@ -3209,7 +3209,7 @@
                     "nvim-plugin",
                     "terminal"
                 ],
-                "updated_at": "2026-11-16T09:44:26Z"
+                "updated_at": "2026-12-02T08:57:11Z"
             },
             {
                 "name": "nvim-ide",
