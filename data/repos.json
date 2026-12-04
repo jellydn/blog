@@ -8,7 +8,7 @@
                 "description": "Comprehensive configuration management for AI coding tools - Replicate my complete setup for Claude Code, OpenCode, Amp, Li, Codex and Claude Code Switch with custom configurations, MCP servers, plugins, and commands.",
                 "url": "https://github.com/jellydn/my-ai-tools",
                 "homepage": "http://ai-tools.itman.fyi/",
-                "stars": 130,
+                "stars": 132,
                 "forks": 13,
                 "language": "Shell",
                 "topics": [
@@ -18,7 +18,7 @@
                     "open-code",
                     "skills"
                 ],
-                "updated_at": "2026-11-18T05:42:12Z"
+                "updated_at": "2026-12-04T02:14:57Z"
             },
             {
                 "name": "gpt4free-demo",
@@ -169,6 +169,20 @@
                 "updated_at": "2026-08-21T03:26:03Z"
             },
             {
+                "name": "ai-photo-coach",
+                "full_name": "jellydn/ai-photo-coach",
+                "description": "Real-time visual guide camera app that helps everyday users take better photos. Built with React Native + VisionCamera v5.",
+                "url": "https://github.com/jellydn/ai-photo-coach",
+                "homepage": "https://jellydn.github.io/ai-photo-coach/",
+                "stars": 3,
+                "forks": 2,
+                "language": "TypeScript",
+                "topics": [
+                    "react-native"
+                ],
+                "updated_at": "2026-12-03T12:23:05Z"
+            },
+            {
                 "name": "flowly",
                 "full_name": "jellydn/flowly",
                 "description": "AI-native engineering assistant for modern development.",
@@ -214,20 +228,6 @@
                     "tmux"
                 ],
                 "updated_at": "2026-11-09T01:05:16Z"
-            },
-            {
-                "name": "ai-photo-coach",
-                "full_name": "jellydn/ai-photo-coach",
-                "description": "Real-time visual guide camera app that helps everyday users take better photos. Built with React Native + VisionCamera v5.",
-                "url": "https://github.com/jellydn/ai-photo-coach",
-                "homepage": "https://jellydn.github.io/ai-photo-coach/",
-                "stars": 2,
-                "forks": 2,
-                "language": "TypeScript",
-                "topics": [
-                    "react-native"
-                ],
-                "updated_at": "2026-10-26T01:18:22Z"
             },
             {
                 "name": "opencode-qwencloud-provider",
