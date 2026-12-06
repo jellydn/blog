@@ -154,6 +154,20 @@
                 "updated_at": "2026-08-21T03:18:24Z"
             },
             {
+                "name": "ai-photo-coach",
+                "full_name": "jellydn/ai-photo-coach",
+                "description": "Real-time visual guide camera app that helps everyday users take better photos. Built with React Native + VisionCamera v5.",
+                "url": "https://github.com/jellydn/ai-photo-coach",
+                "homepage": "https://jellydn.github.io/ai-photo-coach/",
+                "stars": 4,
+                "forks": 2,
+                "language": "TypeScript",
+                "topics": [
+                    "react-native"
+                ],
+                "updated_at": "2026-12-06T05:27:07Z"
+            },
+            {
                 "name": "copilot-tips",
                 "full_name": "jellydn/copilot-tips",
                 "description": "Learn how to improve your code with Github Copilot",
@@ -167,20 +181,6 @@
                     "sveltekit"
                 ],
                 "updated_at": "2026-08-21T03:26:03Z"
-            },
-            {
-                "name": "ai-photo-coach",
-                "full_name": "jellydn/ai-photo-coach",
-                "description": "Real-time visual guide camera app that helps everyday users take better photos. Built with React Native + VisionCamera v5.",
-                "url": "https://github.com/jellydn/ai-photo-coach",
-                "homepage": "https://jellydn.github.io/ai-photo-coach/",
-                "stars": 3,
-                "forks": 2,
-                "language": "TypeScript",
-                "topics": [
-                    "react-native"
-                ],
-                "updated_at": "2026-12-03T12:23:05Z"
             },
             {
                 "name": "flowly",
