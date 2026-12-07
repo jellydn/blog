@@ -606,7 +606,7 @@
                 "url": "https://github.com/jellydn/awesome-typesafe",
                 "homepage": "http://typesafe.itman.fyi/",
                 "stars": 201,
-                "forks": 28,
+                "forks": 29,
                 "language": "",
                 "topics": [
                     "awesome",
@@ -3126,7 +3126,7 @@
                 "description": "A set of vim, zsh, fish, tmux, zeliij, git configuration files and tools.",
                 "url": "https://github.com/jellydn/dotfiles",
                 "homepage": "",
-                "stars": 19,
+                "stars": 20,
                 "forks": 3,
                 "language": "Shell",
                 "topics": [
@@ -3144,7 +3144,7 @@
                     "zellij",
                     "zsh"
                 ],
-                "updated_at": "2026-11-11T03:40:59Z"
+                "updated_at": "2026-12-06T19:27:10Z"
             },
             {
                 "name": "learn-vim-with-vscode",
@@ -3398,7 +3398,7 @@
                 "description": "Another awesome starter for your app base on nextjs + tailwind + react-query + zod + react-hook-form + next-auth +  jotai",
                 "url": "https://github.com/jellydn/next-app-starter",
                 "homepage": "https://next-app-starter.productsway.com",
-                "stars": 281,
+                "stars": 282,
                 "forks": 35,
                 "language": "TypeScript",
                 "topics": [
@@ -3413,7 +3413,7 @@
                     "storybook",
                     "tailwindcss"
                 ],
-                "updated_at": "2026-12-04T08:47:40Z"
+                "updated_at": "2026-12-06T23:41:45Z"
             },
             {
                 "name": "nft-app",
