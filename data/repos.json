@@ -8,7 +8,7 @@
                 "description": "Comprehensive configuration management for AI coding tools - Replicate my complete setup for Claude Code, OpenCode, Amp, Li, Codex and Claude Code Switch with custom configurations, MCP servers, plugins, and commands.",
                 "url": "https://github.com/jellydn/my-ai-tools",
                 "homepage": "http://ai-tools.itman.fyi/",
-                "stars": 132,
+                "stars": 131,
                 "forks": 13,
                 "language": "Shell",
                 "topics": [
@@ -18,7 +18,7 @@
                     "open-code",
                     "skills"
                 ],
-                "updated_at": "2026-12-04T02:14:57Z"
+                "updated_at": "2026-12-07T17:01:07Z"
             },
             {
                 "name": "gpt4free-demo",
@@ -96,14 +96,14 @@
                 "description": "QwenCloud provider for pi — Qwen3.8, DeepSeek V4, GLM-5.2, Wan image, HappyHorse video via OpenAI-compatible API",
                 "url": "https://github.com/jellydn/pi-qwencloud-provider",
                 "homepage": "https://jellydn.github.io/pi-qwencloud-provider/",
-                "stars": 13,
+                "stars": 14,
                 "forks": 1,
                 "language": "TypeScript",
                 "topics": [
                     "pi",
                     "pi-plugins"
                 ],
-                "updated_at": "2026-11-09T01:08:11Z"
+                "updated_at": "2026-12-07T19:48:11Z"
             },
             {
                 "name": "ai-launcher",
@@ -781,6 +781,23 @@
                 "updated_at": "2026-08-21T03:26:17Z"
             },
             {
+                "name": "modern-python-2024-demo",
+                "full_name": "jellydn/modern-python-2024-demo",
+                "description": "Modern development with Python in 2024",
+                "url": "https://github.com/jellydn/modern-python-2024-demo",
+                "homepage": "https://modern-python-demo.fly.dev/docs",
+                "stars": 13,
+                "forks": 1,
+                "language": "Python",
+                "topics": [
+                    "python",
+                    "ruff",
+                    "rye",
+                    "uv"
+                ],
+                "updated_at": "2026-12-08T10:47:52Z"
+            },
+            {
                 "name": "thirdweb-foundry-starter",
                 "full_name": "jellydn/thirdweb-foundry-starter",
                 "description": "Third Web Foundry Stater Template",
@@ -829,23 +846,6 @@
                     "playwright-typescript"
                 ],
                 "updated_at": "2026-09-07T09:47:30Z"
-            },
-            {
-                "name": "modern-python-2024-demo",
-                "full_name": "jellydn/modern-python-2024-demo",
-                "description": "Modern development with Python in 2024",
-                "url": "https://github.com/jellydn/modern-python-2024-demo",
-                "homepage": "https://modern-python-demo.fly.dev/docs",
-                "stars": 12,
-                "forks": 1,
-                "language": "Python",
-                "topics": [
-                    "python",
-                    "ruff",
-                    "rye",
-                    "uv"
-                ],
-                "updated_at": "2026-08-21T03:18:11Z"
             },
             {
                 "name": "github-action-locally",
