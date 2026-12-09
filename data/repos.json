@@ -375,7 +375,7 @@
                 "description": "The easiest way to download any Twitter video from CLI",
                 "url": "https://github.com/jellydn/twt-dl-cli",
                 "homepage": "",
-                "stars": 52,
+                "stars": 53,
                 "forks": 10,
                 "language": "TypeScript",
                 "topics": [
@@ -383,7 +383,7 @@
                     "download-videos",
                     "twitter"
                 ],
-                "updated_at": "2026-11-12T08:07:45Z"
+                "updated_at": "2026-12-09T02:44:04Z"
             },
             {
                 "name": "pi-clinepass-provider",
@@ -572,15 +572,15 @@
                 "description": "Your ultimate guide to setting up Zed with Vim mode, tailored settings, and key bindings for a seamless coding experience",
                 "url": "https://github.com/jellydn/zed-101-setup",
                 "homepage": "https://itman.fyi",
-                "stars": 1477,
-                "forks": 30,
+                "stars": 1479,
+                "forks": 29,
                 "language": "TypeScript",
                 "topics": [
                     "guide",
                     "hacktoberfest",
                     "zed"
                 ],
-                "updated_at": "2026-12-04T20:49:39Z"
+                "updated_at": "2026-12-09T11:14:17Z"
             },
             {
                 "name": "typescript-tips",
@@ -644,14 +644,14 @@
                 "description": "A Real-World Example Using Bun, Docker, and Fly.io 🚀",
                 "url": "https://github.com/jellydn/elysia-demo-app",
                 "homepage": "https://elysia-demo-app.fly.dev/swagger",
-                "stars": 112,
+                "stars": 113,
                 "forks": 9,
                 "language": "TypeScript",
                 "topics": [
                     "bun",
                     "elysiajs"
                 ],
-                "updated_at": "2026-08-21T03:17:55Z"
+                "updated_at": "2026-12-09T03:09:11Z"
             },
             {
                 "name": "new-web-app",
@@ -702,7 +702,7 @@
                 "description": "Interactive visualization and educational resource for adapting the Miryoku keyboard layout system to the Silakka54 split keyboard",
                 "url": "https://github.com/jellydn/miryoku-silakka54-layout",
                 "homepage": "https://kb.itman.fyi/",
-                "stars": 23,
+                "stars": 24,
                 "forks": 10,
                 "language": "HTML",
                 "topics": [
@@ -713,7 +713,7 @@
                     "miryoku",
                     "silakka54"
                 ],
-                "updated_at": "2026-10-27T22:18:51Z"
+                "updated_at": "2026-12-08T15:55:43Z"
             },
             {
                 "name": "arch-linux-on-m2",
@@ -3268,7 +3268,7 @@
                 "description": "Smart Code Review with AI-Powered Insights",
                 "url": "https://github.com/jellydn/vscode-seal-code",
                 "homepage": "https://jellydn.github.io/vscode-seal-code/",
-                "stars": 6,
+                "stars": 7,
                 "forks": 1,
                 "language": "TypeScript",
                 "topics": [
@@ -3280,7 +3280,7 @@
                     "review-tools",
                     "vscode-extension"
                 ],
-                "updated_at": "2026-10-26T01:21:05Z"
+                "updated_at": "2026-12-09T10:13:08Z"
             },
             {
                 "name": "vscode-mux",
@@ -3444,7 +3444,7 @@
                 "url": "https://github.com/jellydn/dapp-token-ico",
                 "homepage": "https://dapp-token-ico.productsway.com/",
                 "stars": 125,
-                "forks": 61,
+                "forks": 60,
                 "language": "TypeScript",
                 "topics": [
                     "crowdsale",
