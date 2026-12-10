@@ -18,7 +18,7 @@
                     "open-code",
                     "skills"
                 ],
-                "updated_at": "2026-12-07T17:01:07Z"
+                "updated_at": "2026-12-09T23:59:09Z"
             },
             {
                 "name": "gpt4free-demo",
@@ -106,6 +106,18 @@
                 "updated_at": "2026-12-07T19:48:11Z"
             },
             {
+                "name": "awesome-software-factories",
+                "full_name": "jellydn/awesome-software-factories",
+                "description": "A curated list of AI-powered software factories: systems that automate multiple stages of the software delivery lifecycle, from intake and planning through implementation, verification, review, and feedback.",
+                "url": "https://github.com/jellydn/awesome-software-factories",
+                "homepage": "",
+                "stars": 10,
+                "forks": 1,
+                "language": "",
+                "topics": [],
+                "updated_at": "2026-12-09T23:32:09Z"
+            },
+            {
                 "name": "ai-launcher",
                 "full_name": "jellydn/ai-launcher",
                 "description": "A fast, secure launcher CLI tool that lets you switch between different AI coding assistants using fuzzy search.",
@@ -124,18 +136,6 @@
                     "open-source"
                 ],
                 "updated_at": "2026-11-10T07:44:48Z"
-            },
-            {
-                "name": "awesome-software-factories",
-                "full_name": "jellydn/awesome-software-factories",
-                "description": "A curated list of AI-powered software factories: systems that automate multiple stages of the software delivery lifecycle, from intake and planning through implementation, verification, review, and feedback.",
-                "url": "https://github.com/jellydn/awesome-software-factories",
-                "homepage": "",
-                "stars": 9,
-                "forks": 0,
-                "language": "",
-                "topics": [],
-                "updated_at": "2026-11-24T19:26:19Z"
             },
             {
                 "name": "summary-chatbot-demo",
@@ -264,7 +264,7 @@
                 "url": "https://github.com/jellydn/awesome-ai-agent-orchestrators",
                 "homepage": "",
                 "stars": 1,
-                "forks": 2,
+                "forks": 5,
                 "language": "",
                 "topics": [],
                 "updated_at": "2026-11-09T00:46:30Z"
@@ -572,7 +572,7 @@
                 "description": "Your ultimate guide to setting up Zed with Vim mode, tailored settings, and key bindings for a seamless coding experience",
                 "url": "https://github.com/jellydn/zed-101-setup",
                 "homepage": "https://itman.fyi",
-                "stars": 1479,
+                "stars": 1480,
                 "forks": 29,
                 "language": "TypeScript",
                 "topics": [
@@ -580,7 +580,7 @@
                     "hacktoberfest",
                     "zed"
                 ],
-                "updated_at": "2026-12-09T11:14:17Z"
+                "updated_at": "2026-12-10T15:52:53Z"
             },
             {
                 "name": "typescript-tips",
@@ -605,7 +605,7 @@
                 "description": "A curated list of awesome 🔥 TypeScript Typesafe Libraries🔥",
                 "url": "https://github.com/jellydn/awesome-typesafe",
                 "homepage": "http://typesafe.itman.fyi/",
-                "stars": 201,
+                "stars": 202,
                 "forks": 29,
                 "language": "",
                 "topics": [
@@ -614,7 +614,7 @@
                     "typesafe",
                     "typescript"
                 ],
-                "updated_at": "2026-11-09T14:53:03Z"
+                "updated_at": "2026-12-10T05:56:30Z"
             },
             {
                 "name": "fastify-starter",
@@ -687,7 +687,7 @@
                 "url": "https://github.com/jellydn/express-vercel-starter",
                 "homepage": "https://express-starter.productsway.com/api",
                 "stars": 25,
-                "forks": 14,
+                "forks": 13,
                 "language": "TypeScript",
                 "topics": [
                     "express",
@@ -1582,6 +1582,18 @@
                     "remix-stack"
                 ],
                 "updated_at": "2022-06-22T10:27:12Z"
+            },
+            {
+                "name": "modern-python-2026-demo",
+                "full_name": "jellydn/modern-python-2026-demo",
+                "description": "Modern development with Python in 2026",
+                "url": "https://github.com/jellydn/modern-python-2026-demo",
+                "homepage": "",
+                "stars": 1,
+                "forks": 0,
+                "language": "Python",
+                "topics": [],
+                "updated_at": "2026-12-10T00:58:41Z"
             },
             {
                 "name": "retone",
@@ -3355,7 +3367,7 @@
                 "description": "This package reads your JSDoc-annotated source code on NextJS API route and generates an OpenAPI (Swagger) specification.",
                 "url": "https://github.com/jellydn/next-swagger-doc",
                 "homepage": "https://next-swagger-doc-demo.productsway.com/api-doc",
-                "stars": 521,
+                "stars": 522,
                 "forks": 37,
                 "language": "TypeScript",
                 "topics": [
@@ -3365,7 +3377,7 @@
                     "nextjs",
                     "swagger"
                 ],
-                "updated_at": "2026-11-19T22:12:40Z"
+                "updated_at": "2026-12-10T11:50:27Z"
             },
             {
                 "name": "dapp-starter",
@@ -3399,7 +3411,7 @@
                 "url": "https://github.com/jellydn/next-app-starter",
                 "homepage": "https://next-app-starter.productsway.com",
                 "stars": 282,
-                "forks": 35,
+                "forks": 36,
                 "language": "TypeScript",
                 "topics": [
                     "biomejs",
