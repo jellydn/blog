@@ -3367,7 +3367,7 @@
                 "description": "This package reads your JSDoc-annotated source code on NextJS API route and generates an OpenAPI (Swagger) specification.",
                 "url": "https://github.com/jellydn/next-swagger-doc",
                 "homepage": "https://next-swagger-doc-demo.productsway.com/api-doc",
-                "stars": 522,
+                "stars": 521,
                 "forks": 37,
                 "language": "TypeScript",
                 "topics": [
@@ -3377,7 +3377,7 @@
                     "nextjs",
                     "swagger"
                 ],
-                "updated_at": "2026-12-10T11:50:27Z"
+                "updated_at": "2026-12-10T20:45:17Z"
             },
             {
                 "name": "dapp-starter",
