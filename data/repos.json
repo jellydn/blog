@@ -111,11 +111,11 @@
                 "description": "A curated list of AI-powered software factories: systems that automate multiple stages of the software delivery lifecycle, from intake and planning through implementation, verification, review, and feedback.",
                 "url": "https://github.com/jellydn/awesome-software-factories",
                 "homepage": "",
-                "stars": 10,
+                "stars": 11,
                 "forks": 1,
                 "language": "",
                 "topics": [],
-                "updated_at": "2026-12-09T23:32:09Z"
+                "updated_at": "2026-12-12T14:12:59Z"
             },
             {
                 "name": "ai-launcher",
@@ -230,6 +230,18 @@
                 "updated_at": "2026-11-09T01:05:16Z"
             },
             {
+                "name": "awesome-ai-agent-orchestrators",
+                "full_name": "jellydn/awesome-ai-agent-orchestrators",
+                "description": "",
+                "url": "https://github.com/jellydn/awesome-ai-agent-orchestrators",
+                "homepage": "",
+                "stars": 1,
+                "forks": 6,
+                "language": "TypeScript",
+                "topics": [],
+                "updated_at": "2026-12-12T02:54:55Z"
+            },
+            {
                 "name": "opencode-qwencloud-provider",
                 "full_name": "jellydn/opencode-qwencloud-provider",
                 "description": "QwenCloud provider config for opencode — Qwen3.8, Qwen3.7, Qwen3.6, DeepSeek V4, and GLM-5.2 via QwenCloud's OpenAI-compatible API.",
@@ -256,18 +268,6 @@
                     "llm"
                 ],
                 "updated_at": "2026-11-09T01:07:09Z"
-            },
-            {
-                "name": "awesome-ai-agent-orchestrators",
-                "full_name": "jellydn/awesome-ai-agent-orchestrators",
-                "description": "",
-                "url": "https://github.com/jellydn/awesome-ai-agent-orchestrators",
-                "homepage": "",
-                "stars": 1,
-                "forks": 5,
-                "language": "",
-                "topics": [],
-                "updated_at": "2026-11-09T00:46:30Z"
             },
             {
                 "name": "prompt-bench",
@@ -644,14 +644,14 @@
                 "description": "A Real-World Example Using Bun, Docker, and Fly.io 🚀",
                 "url": "https://github.com/jellydn/elysia-demo-app",
                 "homepage": "https://elysia-demo-app.fly.dev/swagger",
-                "stars": 113,
+                "stars": 112,
                 "forks": 9,
                 "language": "TypeScript",
                 "topics": [
                     "bun",
                     "elysiajs"
                 ],
-                "updated_at": "2026-12-09T03:09:11Z"
+                "updated_at": "2026-12-12T06:11:50Z"
             },
             {
                 "name": "new-web-app",
