@@ -572,7 +572,7 @@
                 "description": "Your ultimate guide to setting up Zed with Vim mode, tailored settings, and key bindings for a seamless coding experience",
                 "url": "https://github.com/jellydn/zed-101-setup",
                 "homepage": "https://itman.fyi",
-                "stars": 1481,
+                "stars": 1482,
                 "forks": 29,
                 "language": "TypeScript",
                 "topics": [
@@ -580,7 +580,7 @@
                     "hacktoberfest",
                     "zed"
                 ],
-                "updated_at": "2026-12-12T18:12:49Z"
+                "updated_at": "2026-12-14T03:27:18Z"
             },
             {
                 "name": "typescript-tips",
@@ -3379,7 +3379,7 @@
                 "description": "This package reads your JSDoc-annotated source code on NextJS API route and generates an OpenAPI (Swagger) specification.",
                 "url": "https://github.com/jellydn/next-swagger-doc",
                 "homepage": "https://next-swagger-doc-demo.productsway.com/api-doc",
-                "stars": 521,
+                "stars": 520,
                 "forks": 37,
                 "language": "TypeScript",
                 "topics": [
@@ -3389,7 +3389,7 @@
                     "nextjs",
                     "swagger"
                 ],
-                "updated_at": "2026-12-10T20:45:17Z"
+                "updated_at": "2026-12-14T13:24:40Z"
             },
             {
                 "name": "dapp-starter",
