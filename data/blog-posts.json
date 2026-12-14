@@ -1,5 +1,13 @@
 [
     {
+        "slug": "when-customer-support-costs-more-than-the-product-itself",
+        "title": "When Customer Support Costs More Than the Product Itself",
+        "description": "Bye bye Amazon Kindle",
+        "date": "2026-12-14T08:20:13.342Z",
+        "tags": [],
+        "hero_image": "https://cdn.hashnode.com/uploads/covers/56ee654dbcca2d711e191e2a/0fa104fa-a4f5-4e53-a4a8-44dea1ecc580.jpg"
+    },
+    {
         "slug": "power-up-9-build-a-personal-ai-coding-cloud-on-your-mac",
         "title": "Power-Up #9: Build a Personal AI Coding Cloud on Your Mac",
         "description": "With Amp, Claude Model Routing and smolvm, we can build a personal AI coding environment using hardware and subscriptions we already have.",
