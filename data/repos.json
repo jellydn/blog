@@ -112,7 +112,7 @@
                 "url": "https://github.com/jellydn/awesome-software-factories",
                 "homepage": "",
                 "stars": 11,
-                "forks": 1,
+                "forks": 2,
                 "language": "",
                 "topics": [],
                 "updated_at": "2026-12-12T14:12:59Z"
@@ -236,7 +236,7 @@
                 "url": "https://github.com/jellydn/awesome-ai-agent-orchestrators",
                 "homepage": "",
                 "stars": 1,
-                "forks": 7,
+                "forks": 8,
                 "language": "TypeScript",
                 "topics": [],
                 "updated_at": "2026-12-12T02:54:55Z"
@@ -572,7 +572,7 @@
                 "description": "Your ultimate guide to setting up Zed with Vim mode, tailored settings, and key bindings for a seamless coding experience",
                 "url": "https://github.com/jellydn/zed-101-setup",
                 "homepage": "https://itman.fyi",
-                "stars": 1482,
+                "stars": 1483,
                 "forks": 29,
                 "language": "TypeScript",
                 "topics": [
@@ -580,7 +580,7 @@
                     "hacktoberfest",
                     "zed"
                 ],
-                "updated_at": "2026-12-14T03:27:18Z"
+                "updated_at": "2026-12-15T14:22:47Z"
             },
             {
                 "name": "typescript-tips",
@@ -589,7 +589,7 @@
                 "url": "https://github.com/jellydn/typescript-tips",
                 "homepage": "https://jellydn.github.io/typescript-tips/",
                 "stars": 440,
-                "forks": 87,
+                "forks": 88,
                 "language": "",
                 "topics": [
                     "awesome-list",
