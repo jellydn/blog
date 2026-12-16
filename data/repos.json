@@ -375,7 +375,7 @@
                 "description": "The easiest way to download any Twitter video from CLI",
                 "url": "https://github.com/jellydn/twt-dl-cli",
                 "homepage": "",
-                "stars": 54,
+                "stars": 55,
                 "forks": 10,
                 "language": "TypeScript",
                 "topics": [
@@ -383,7 +383,7 @@
                     "download-videos",
                     "twitter"
                 ],
-                "updated_at": "2026-12-13T16:04:51Z"
+                "updated_at": "2026-12-16T11:34:00Z"
             },
             {
                 "name": "pi-clinepass-provider",
@@ -1582,6 +1582,23 @@
                     "remix-stack"
                 ],
                 "updated_at": "2022-06-22T10:27:12Z"
+            },
+            {
+                "name": "bloom-app-grout",
+                "full_name": "jellydn/bloom-app-grout",
+                "description": "A RomM client for the Bloom custom firmware",
+                "url": "https://github.com/jellydn/bloom-app-grout",
+                "homepage": "",
+                "stars": 1,
+                "forks": 0,
+                "language": "Go",
+                "topics": [
+                    "bloom",
+                    "grout",
+                    "romm",
+                    "romm-client"
+                ],
+                "updated_at": "2026-12-16T04:00:12Z"
             },
             {
                 "name": "modern-python-2026-demo",
