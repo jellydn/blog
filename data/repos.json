@@ -8,7 +8,7 @@
                 "description": "Comprehensive configuration management for AI coding tools - Replicate my complete setup for Claude Code, OpenCode, Amp, Li, Codex and Claude Code Switch with custom configurations, MCP servers, plugins, and commands.",
                 "url": "https://github.com/jellydn/my-ai-tools",
                 "homepage": "http://ai-tools.itman.fyi/",
-                "stars": 131,
+                "stars": 132,
                 "forks": 13,
                 "language": "Shell",
                 "topics": [
@@ -18,7 +18,7 @@
                     "open-code",
                     "skills"
                 ],
-                "updated_at": "2026-12-09T23:59:09Z"
+                "updated_at": "2026-12-16T13:59:21Z"
             },
             {
                 "name": "gpt4free-demo",
@@ -572,7 +572,7 @@
                 "description": "Your ultimate guide to setting up Zed with Vim mode, tailored settings, and key bindings for a seamless coding experience",
                 "url": "https://github.com/jellydn/zed-101-setup",
                 "homepage": "https://itman.fyi",
-                "stars": 1483,
+                "stars": 1484,
                 "forks": 29,
                 "language": "TypeScript",
                 "topics": [
@@ -580,7 +580,7 @@
                     "hacktoberfest",
                     "zed"
                 ],
-                "updated_at": "2026-12-15T14:22:47Z"
+                "updated_at": "2026-12-16T16:40:47Z"
             },
             {
                 "name": "typescript-tips",
@@ -1338,6 +1338,18 @@
                 "language": "TypeScript",
                 "topics": [],
                 "updated_at": "2025-08-11T02:28:22Z"
+            },
+            {
+                "name": "my-kindle",
+                "full_name": "jellydn/my-kindle",
+                "description": "My Kindle Paperwhite 4 setup with Inkwell: apps, readers, dashboard, experiments and lessons learned. #LearnInPublic",
+                "url": "https://github.com/jellydn/my-kindle",
+                "homepage": "",
+                "stars": 2,
+                "forks": 0,
+                "language": "C",
+                "topics": [],
+                "updated_at": "2026-12-17T08:51:11Z"
             },
             {
                 "name": "awesome-bot",
@@ -3508,7 +3520,7 @@
                 "description": "NodeJS/Go + gRPC/Connect + NextJS",
                 "url": "https://github.com/jellydn/grpc-demo-monorepo",
                 "homepage": "",
-                "stars": 64,
+                "stars": 63,
                 "forks": 4,
                 "language": "TypeScript",
                 "topics": [
@@ -3521,7 +3533,7 @@
                     "protobuf-es",
                     "typescript"
                 ],
-                "updated_at": "2026-08-21T03:18:06Z"
+                "updated_at": "2026-12-17T00:04:37Z"
             },
             {
                 "name": "next-validations",
