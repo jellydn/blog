@@ -213,6 +213,18 @@
                 "updated_at": "2026-10-19T01:08:22Z"
             },
             {
+                "name": "awesome-ai-agent-orchestrators",
+                "full_name": "jellydn/awesome-ai-agent-orchestrators",
+                "description": "",
+                "url": "https://github.com/jellydn/awesome-ai-agent-orchestrators",
+                "homepage": "",
+                "stars": 2,
+                "forks": 8,
+                "language": "TypeScript",
+                "topics": [],
+                "updated_at": "2026-12-17T17:28:06Z"
+            },
+            {
                 "name": "logpilot",
                 "full_name": "jellydn/logpilot",
                 "description": "AI-Native tmux Log Copilot for Support Incident Tracking",
@@ -228,18 +240,6 @@
                     "tmux"
                 ],
                 "updated_at": "2026-11-09T01:05:16Z"
-            },
-            {
-                "name": "awesome-ai-agent-orchestrators",
-                "full_name": "jellydn/awesome-ai-agent-orchestrators",
-                "description": "",
-                "url": "https://github.com/jellydn/awesome-ai-agent-orchestrators",
-                "homepage": "",
-                "stars": 1,
-                "forks": 8,
-                "language": "TypeScript",
-                "topics": [],
-                "updated_at": "2026-12-12T02:54:55Z"
             },
             {
                 "name": "opencode-qwencloud-provider",
@@ -572,7 +572,7 @@
                 "description": "Your ultimate guide to setting up Zed with Vim mode, tailored settings, and key bindings for a seamless coding experience",
                 "url": "https://github.com/jellydn/zed-101-setup",
                 "homepage": "https://itman.fyi",
-                "stars": 1484,
+                "stars": 1486,
                 "forks": 29,
                 "language": "TypeScript",
                 "topics": [
@@ -580,7 +580,7 @@
                     "hacktoberfest",
                     "zed"
                 ],
-                "updated_at": "2026-12-16T16:40:47Z"
+                "updated_at": "2026-12-18T08:08:50Z"
             },
             {
                 "name": "typescript-tips",
