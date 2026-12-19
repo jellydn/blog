@@ -26,7 +26,7 @@
                 "description": "A slow guide on setting up a free OpenAI GPT-4 API on your local machine.",
                 "url": "https://github.com/jellydn/gpt4free-demo",
                 "homepage": "",
-                "stars": 97,
+                "stars": 98,
                 "forks": 15,
                 "language": "TypeScript",
                 "topics": [
@@ -34,7 +34,7 @@
                     "gpt4free",
                     "raycast-extension"
                 ],
-                "updated_at": "2026-11-04T23:21:36Z"
+                "updated_at": "2026-12-19T06:16:39Z"
             },
             {
                 "name": "gpt4all-cli",
@@ -589,7 +589,7 @@
                 "url": "https://github.com/jellydn/typescript-tips",
                 "homepage": "https://jellydn.github.io/typescript-tips/",
                 "stars": 440,
-                "forks": 88,
+                "forks": 87,
                 "language": "",
                 "topics": [
                     "awesome-list",
@@ -1344,12 +1344,16 @@
                 "full_name": "jellydn/my-kindle",
                 "description": "My Kindle Paperwhite 4 setup with Inkwell: apps, readers, dashboard, experiments and lessons learned. #LearnInPublic",
                 "url": "https://github.com/jellydn/my-kindle",
-                "homepage": "",
+                "homepage": "https://blog.productsway.com/i-gave-my-kindle-a-second-life-with-linux",
                 "stars": 2,
                 "forks": 0,
                 "language": "C",
-                "topics": [],
-                "updated_at": "2026-12-17T08:51:11Z"
+                "topics": [
+                    "kindle",
+                    "kindle-jailbreak",
+                    "kindle-paperwhite"
+                ],
+                "updated_at": "2026-12-18T15:33:08Z"
             },
             {
                 "name": "awesome-bot",
@@ -3408,7 +3412,7 @@
                 "description": "This package reads your JSDoc-annotated source code on NextJS API route and generates an OpenAPI (Swagger) specification.",
                 "url": "https://github.com/jellydn/next-swagger-doc",
                 "homepage": "https://next-swagger-doc-demo.productsway.com/api-doc",
-                "stars": 520,
+                "stars": 521,
                 "forks": 37,
                 "language": "TypeScript",
                 "topics": [
@@ -3418,7 +3422,7 @@
                     "nextjs",
                     "swagger"
                 ],
-                "updated_at": "2026-12-14T13:24:40Z"
+                "updated_at": "2026-12-19T07:02:09Z"
             },
             {
                 "name": "dapp-starter",
@@ -3451,7 +3455,7 @@
                 "description": "Another awesome starter for your app base on nextjs + tailwind + react-query + zod + react-hook-form + next-auth +  jotai",
                 "url": "https://github.com/jellydn/next-app-starter",
                 "homepage": "https://next-app-starter.productsway.com",
-                "stars": 282,
+                "stars": 281,
                 "forks": 36,
                 "language": "TypeScript",
                 "topics": [
@@ -3466,7 +3470,7 @@
                     "storybook",
                     "tailwindcss"
                 ],
-                "updated_at": "2026-12-06T23:41:45Z"
+                "updated_at": "2026-12-18T18:03:07Z"
             },
             {
                 "name": "nft-app",
