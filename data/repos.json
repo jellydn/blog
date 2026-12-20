@@ -588,7 +588,7 @@
                 "description": "A curated list of awesome 🔥 TypeScript Tips 🔥",
                 "url": "https://github.com/jellydn/typescript-tips",
                 "homepage": "https://jellydn.github.io/typescript-tips/",
-                "stars": 440,
+                "stars": 439,
                 "forks": 87,
                 "language": "",
                 "topics": [
@@ -597,7 +597,7 @@
                     "tips-and-tricks",
                     "typescript"
                 ],
-                "updated_at": "2026-11-29T08:21:20Z"
+                "updated_at": "2026-12-20T08:32:37Z"
             },
             {
                 "name": "awesome-typesafe",
@@ -2089,9 +2089,21 @@
                 "homepage": "",
                 "stars": 0,
                 "forks": 0,
-                "language": "",
+                "language": "Rust",
                 "topics": [],
-                "updated_at": "2026-12-13T13:53:36Z"
+                "updated_at": "2026-12-20T07:45:46Z"
+            },
+            {
+                "name": "flowly-e2e-271",
+                "full_name": "jellydn/flowly-e2e-271",
+                "description": "",
+                "url": "https://github.com/jellydn/flowly-e2e-271",
+                "homepage": "",
+                "stars": 0,
+                "forks": 0,
+                "language": "JavaScript",
+                "topics": [],
+                "updated_at": "2026-12-20T06:23:06Z"
             },
             {
                 "name": "cadivo",
