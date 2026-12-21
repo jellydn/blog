@@ -219,7 +219,7 @@
                 "url": "https://github.com/jellydn/awesome-ai-agent-orchestrators",
                 "homepage": "",
                 "stars": 2,
-                "forks": 8,
+                "forks": 9,
                 "language": "TypeScript",
                 "topics": [],
                 "updated_at": "2026-12-17T17:28:06Z"
@@ -1600,6 +1600,18 @@
                 "updated_at": "2022-06-22T10:27:12Z"
             },
             {
+                "name": "my-xteink",
+                "full_name": "jellydn/my-xteink",
+                "description": "My XTEINK setup, firmware, configurations, experiments and lessons learned. #LearnInPublic",
+                "url": "https://github.com/jellydn/my-xteink",
+                "homepage": "",
+                "stars": 1,
+                "forks": 0,
+                "language": "Rust",
+                "topics": [],
+                "updated_at": "2026-12-20T10:37:19Z"
+            },
+            {
                 "name": "bloom-app-grout",
                 "full_name": "jellydn/bloom-app-grout",
                 "description": "A RomM client for the Bloom custom firmware",
@@ -2080,18 +2092,6 @@
                     "typescript"
                 ],
                 "updated_at": "2022-12-28T04:11:44Z"
-            },
-            {
-                "name": "my-xteink",
-                "full_name": "jellydn/my-xteink",
-                "description": "My XTEINK setup, firmware, configurations, experiments and lessons learned. #LearnInPublic",
-                "url": "https://github.com/jellydn/my-xteink",
-                "homepage": "",
-                "stars": 0,
-                "forks": 0,
-                "language": "Rust",
-                "topics": [],
-                "updated_at": "2026-12-20T07:45:46Z"
             },
             {
                 "name": "flowly-e2e-271",
@@ -3049,7 +3049,7 @@
                 "description": "Hurl.nvim is a Neovim plugin designed to run HTTP requests directly from `.hurl` files. Elevate your API development workflow by executing and viewing responses without leaving your editor.",
                 "url": "https://github.com/jellydn/hurl.nvim",
                 "homepage": "https://gyazo.com/19492e8b5366cec3f22d5fd97a63f37a",
-                "stars": 262,
+                "stars": 264,
                 "forks": 21,
                 "language": "Lua",
                 "topics": [
@@ -3058,7 +3058,7 @@
                     "neovim",
                     "neovim-plugin"
                 ],
-                "updated_at": "2026-11-13T02:45:48Z"
+                "updated_at": "2026-12-21T00:15:47Z"
             },
             {
                 "name": "lazy-nvim-ide",
@@ -3307,7 +3307,7 @@
                 "url": "https://github.com/jellydn/vscode-hurl-runner",
                 "homepage": "https://marketplace.visualstudio.com/items?itemName=jellydn.vscode-hurl-runner",
                 "stars": 21,
-                "forks": 4,
+                "forks": 3,
                 "language": "TypeScript",
                 "topics": [
                     "hacktoberfest",
