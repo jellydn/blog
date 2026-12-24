@@ -8,7 +8,7 @@
                 "description": "Comprehensive configuration management for AI coding tools - Replicate my complete setup for Claude Code, OpenCode, Amp, Li, Codex and Claude Code Switch with custom configurations, MCP servers, plugins, and commands.",
                 "url": "https://github.com/jellydn/my-ai-tools",
                 "homepage": "http://ai-tools.itman.fyi/",
-                "stars": 132,
+                "stars": 133,
                 "forks": 13,
                 "language": "Shell",
                 "topics": [
@@ -18,7 +18,7 @@
                     "open-code",
                     "skills"
                 ],
-                "updated_at": "2026-12-16T13:59:21Z"
+                "updated_at": "2026-12-24T01:58:59Z"
             },
             {
                 "name": "gpt4free-demo",
@@ -295,6 +295,21 @@
                 "language": "HTML",
                 "topics": [],
                 "updated_at": "2026-11-05T14:21:02Z"
+            },
+            {
+                "name": "formal-verification-101",
+                "full_name": "jellydn/formal-verification-101",
+                "description": "Learning in public: what I learned from each formal verification tool I tried on my own projects.",
+                "url": "https://github.com/jellydn/formal-verification-101",
+                "homepage": "https://jellydn.github.io/formal-verification-101/",
+                "stars": 0,
+                "forks": 0,
+                "language": "Shell",
+                "topics": [
+                    "ai",
+                    "formal-verification"
+                ],
+                "updated_at": "2026-12-24T08:59:17Z"
             },
             {
                 "name": "smart-resume-matcher",
