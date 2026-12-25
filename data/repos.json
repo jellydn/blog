@@ -111,11 +111,11 @@
                 "description": "A curated list of AI-powered software factories: systems that automate multiple stages of the software delivery lifecycle, from intake and planning through implementation, verification, review, and feedback.",
                 "url": "https://github.com/jellydn/awesome-software-factories",
                 "homepage": "",
-                "stars": 11,
+                "stars": 12,
                 "forks": 3,
                 "language": "",
                 "topics": [],
-                "updated_at": "2026-12-12T14:12:59Z"
+                "updated_at": "2026-12-24T22:36:51Z"
             },
             {
                 "name": "ai-launcher",
@@ -160,7 +160,7 @@
                 "url": "https://github.com/jellydn/ai-photo-coach",
                 "homepage": "https://jellydn.github.io/ai-photo-coach/",
                 "stars": 5,
-                "forks": 2,
+                "forks": 5,
                 "language": "TypeScript",
                 "topics": [
                     "react-native"
@@ -219,7 +219,7 @@
                 "url": "https://github.com/jellydn/awesome-ai-agent-orchestrators",
                 "homepage": "",
                 "stars": 2,
-                "forks": 8,
+                "forks": 9,
                 "language": "TypeScript",
                 "topics": [],
                 "updated_at": "2026-12-17T17:28:06Z"
@@ -240,6 +240,21 @@
                     "tmux"
                 ],
                 "updated_at": "2026-11-09T01:05:16Z"
+            },
+            {
+                "name": "formal-verification-101",
+                "full_name": "jellydn/formal-verification-101",
+                "description": "Learning in public: what I learned from each formal verification tool I tried on my own projects.",
+                "url": "https://github.com/jellydn/formal-verification-101",
+                "homepage": "https://jellydn.github.io/formal-verification-101/",
+                "stars": 1,
+                "forks": 0,
+                "language": "Shell",
+                "topics": [
+                    "ai",
+                    "formal-verification"
+                ],
+                "updated_at": "2026-12-24T10:37:12Z"
             },
             {
                 "name": "opencode-qwencloud-provider",
@@ -295,21 +310,6 @@
                 "language": "HTML",
                 "topics": [],
                 "updated_at": "2026-11-05T14:21:02Z"
-            },
-            {
-                "name": "formal-verification-101",
-                "full_name": "jellydn/formal-verification-101",
-                "description": "Learning in public: what I learned from each formal verification tool I tried on my own projects.",
-                "url": "https://github.com/jellydn/formal-verification-101",
-                "homepage": "https://jellydn.github.io/formal-verification-101/",
-                "stars": 0,
-                "forks": 0,
-                "language": "Shell",
-                "topics": [
-                    "ai",
-                    "formal-verification"
-                ],
-                "updated_at": "2026-12-24T08:59:17Z"
             },
             {
                 "name": "smart-resume-matcher",
@@ -604,7 +604,7 @@
                 "url": "https://github.com/jellydn/typescript-tips",
                 "homepage": "https://jellydn.github.io/typescript-tips/",
                 "stars": 439,
-                "forks": 86,
+                "forks": 85,
                 "language": "",
                 "topics": [
                     "awesome-list",
