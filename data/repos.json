@@ -219,7 +219,7 @@
                 "url": "https://github.com/jellydn/awesome-ai-agent-orchestrators",
                 "homepage": "",
                 "stars": 2,
-                "forks": 10,
+                "forks": 12,
                 "language": "TypeScript",
                 "topics": [],
                 "updated_at": "2026-12-17T17:28:06Z"
@@ -406,14 +406,14 @@
                 "description": "ClinePass provider for pi — 12 curated coding models (GLM-5.3, Kimi K3, DeepSeek V4.1 Flash, Muse Spark 1.3 Contributor, Qwen3.8 Max, and more) through Cline's $9.99/month subscription with 2-5x the usage compared to standard API rates.",
                 "url": "https://github.com/jellydn/pi-clinepass-provider",
                 "homepage": "https://jellydn.github.io/pi-clinepass-provider/",
-                "stars": 19,
-                "forks": 9,
+                "stars": 20,
+                "forks": 10,
                 "language": "TypeScript",
                 "topics": [
                     "pi",
                     "pi-plugins"
                 ],
-                "updated_at": "2026-11-19T12:06:26Z"
+                "updated_at": "2026-12-28T04:46:13Z"
             },
             {
                 "name": "cspell-tool",
@@ -587,7 +587,7 @@
                 "description": "Your ultimate guide to setting up Zed with Vim mode, tailored settings, and key bindings for a seamless coding experience",
                 "url": "https://github.com/jellydn/zed-101-setup",
                 "homepage": "https://itman.fyi",
-                "stars": 1485,
+                "stars": 1484,
                 "forks": 29,
                 "language": "TypeScript",
                 "topics": [
@@ -595,7 +595,7 @@
                     "hacktoberfest",
                     "zed"
                 ],
-                "updated_at": "2026-12-22T21:24:01Z"
+                "updated_at": "2026-12-28T06:28:46Z"
             },
             {
                 "name": "typescript-tips",
@@ -3064,7 +3064,7 @@
                 "description": "Hurl.nvim is a Neovim plugin designed to run HTTP requests directly from `.hurl` files. Elevate your API development workflow by executing and viewing responses without leaving your editor.",
                 "url": "https://github.com/jellydn/hurl.nvim",
                 "homepage": "https://gyazo.com/19492e8b5366cec3f22d5fd97a63f37a",
-                "stars": 264,
+                "stars": 265,
                 "forks": 21,
                 "language": "Lua",
                 "topics": [
@@ -3073,7 +3073,7 @@
                     "neovim",
                     "neovim-plugin"
                 ],
-                "updated_at": "2026-12-21T00:15:47Z"
+                "updated_at": "2026-12-28T07:46:51Z"
             },
             {
                 "name": "lazy-nvim-ide",
@@ -3352,7 +3352,7 @@
                 "description": "Smart Code Review with AI-Powered Insights",
                 "url": "https://github.com/jellydn/vscode-seal-code",
                 "homepage": "https://jellydn.github.io/vscode-seal-code/",
-                "stars": 7,
+                "stars": 8,
                 "forks": 1,
                 "language": "TypeScript",
                 "topics": [
@@ -3364,7 +3364,7 @@
                     "review-tools",
                     "vscode-extension"
                 ],
-                "updated_at": "2026-12-09T10:13:08Z"
+                "updated_at": "2026-12-28T03:17:28Z"
             },
             {
                 "name": "vscode-mux",
