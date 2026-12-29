@@ -138,6 +138,20 @@
                 "updated_at": "2026-11-10T07:44:48Z"
             },
             {
+                "name": "ai-photo-coach",
+                "full_name": "jellydn/ai-photo-coach",
+                "description": "Real-time visual guide camera app that helps everyday users take better photos. Built with React Native + VisionCamera v5.",
+                "url": "https://github.com/jellydn/ai-photo-coach",
+                "homepage": "https://jellydn.github.io/ai-photo-coach/",
+                "stars": 6,
+                "forks": 5,
+                "language": "TypeScript",
+                "topics": [
+                    "react-native"
+                ],
+                "updated_at": "2026-12-29T09:00:57Z"
+            },
+            {
                 "name": "summary-chatbot-demo",
                 "full_name": "jellydn/summary-chatbot-demo",
                 "description": "🤖 Build an intelligent Summary ChatBot with AI technologies. Simplify content extraction and make summarisation easy.",
@@ -152,20 +166,6 @@
                     "llm"
                 ],
                 "updated_at": "2026-08-21T03:18:24Z"
-            },
-            {
-                "name": "ai-photo-coach",
-                "full_name": "jellydn/ai-photo-coach",
-                "description": "Real-time visual guide camera app that helps everyday users take better photos. Built with React Native + VisionCamera v5.",
-                "url": "https://github.com/jellydn/ai-photo-coach",
-                "homepage": "https://jellydn.github.io/ai-photo-coach/",
-                "stars": 5,
-                "forks": 5,
-                "language": "TypeScript",
-                "topics": [
-                    "react-native"
-                ],
-                "updated_at": "2026-12-22T06:27:22Z"
             },
             {
                 "name": "copilot-tips",
