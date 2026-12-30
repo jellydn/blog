@@ -112,7 +112,7 @@
                 "url": "https://github.com/jellydn/awesome-software-factories",
                 "homepage": "",
                 "stars": 12,
-                "forks": 4,
+                "forks": 6,
                 "language": "",
                 "topics": [],
                 "updated_at": "2026-12-24T22:36:51Z"
@@ -219,7 +219,7 @@
                 "url": "https://github.com/jellydn/awesome-ai-agent-orchestrators",
                 "homepage": "",
                 "stars": 2,
-                "forks": 12,
+                "forks": 13,
                 "language": "TypeScript",
                 "topics": [],
                 "updated_at": "2026-12-17T17:28:06Z"
@@ -587,7 +587,7 @@
                 "description": "Your ultimate guide to setting up Zed with Vim mode, tailored settings, and key bindings for a seamless coding experience",
                 "url": "https://github.com/jellydn/zed-101-setup",
                 "homepage": "https://itman.fyi",
-                "stars": 1484,
+                "stars": 1486,
                 "forks": 29,
                 "language": "TypeScript",
                 "topics": [
@@ -595,7 +595,7 @@
                     "hacktoberfest",
                     "zed"
                 ],
-                "updated_at": "2026-12-28T06:28:46Z"
+                "updated_at": "2026-12-30T08:47:55Z"
             },
             {
                 "name": "typescript-tips",
@@ -620,7 +620,7 @@
                 "description": "A curated list of awesome 🔥 TypeScript Typesafe Libraries🔥",
                 "url": "https://github.com/jellydn/awesome-typesafe",
                 "homepage": "http://typesafe.itman.fyi/",
-                "stars": 201,
+                "stars": 202,
                 "forks": 29,
                 "language": "",
                 "topics": [
@@ -629,7 +629,7 @@
                     "typesafe",
                     "typescript"
                 ],
-                "updated_at": "2026-12-21T20:24:32Z"
+                "updated_at": "2026-12-29T22:10:14Z"
             },
             {
                 "name": "fastify-starter",
