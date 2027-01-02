@@ -54,7 +54,7 @@ export function BlogPostsSection({
                                 : 'Guides, TILs, and tutorials'}
                         </p>
                     </div>
-                    <a href={resolvedAllPostsUrl} className="btn btn-primary">
+                    <a href={resolvedAllPostsUrl} className="btn btn-outline">
                         View All Posts
                     </a>
                 </div>

@@ -1,4 +1,4 @@
-import { StarIcon } from 'components/Icons';
+import { RepoStars } from 'components/RepoStars';
 
 export type NvimPluginCardProps = {
     name: string;
@@ -26,20 +26,17 @@ export function NvimPluginCard({
                 <h3 className="font-semibold text-base-content group-hover:text-primary transition-colors">
                     {name}
                 </h3>
-                <span className="flex items-center gap-1 text-xs text-base-content/60 shrink-0">
-                    <StarIcon className="w-3.5 h-3.5 text-yellow-500" />
-                    {stars}
-                </span>
+                <RepoStars
+                    stars={stars}
+                    className="shrink-0 text-xs text-base-content/60"
+                />
             </div>
             <p className="text-sm text-base-content/70 line-clamp-2">
                 {description}
             </p>
             <div className="flex flex-wrap gap-1.5 mt-3">
                 {topics.slice(0, 2).map((topic) => (
-                    <span
-                        key={topic}
-                        className="px-2 py-0.5 text-xs rounded-md bg-base-300/50 text-base-content/60"
-                    >
+                    <span key={topic} className="badge badge-outline text-xs">
                         {topic}
                     </span>
                 ))}

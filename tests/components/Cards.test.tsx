@@ -124,8 +124,8 @@ describe('CliToolCard', () => {
             <CliToolCard {...defaultProps} language="" />,
         );
 
-        // Only the star badge and the two topic badges remain
-        expect(container.querySelectorAll('.badge')).toHaveLength(3);
+        // Only the two topic badges remain
+        expect(container.querySelectorAll('.badge')).toHaveLength(2);
     });
 
     it('renders the link with correct external attributes', () => {

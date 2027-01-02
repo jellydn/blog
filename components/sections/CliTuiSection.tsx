@@ -25,6 +25,7 @@ export function CliTuiSection({ tools }: CliTuiSectionProps) {
                         href="https://github.com/jellydn?tab=repositories&q=cli"
                         target="_blank"
                         rel="noreferrer"
+                        variant="outline"
                         aria-label="View all my CLI and TUI tools"
                     >
                         View CLI Repos

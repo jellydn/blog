@@ -105,7 +105,7 @@ const PostsPage = ({ title, description, items }: PostsPageProps) => {
                                                     href={`${BLOG_URL}/${post.slug}`}
                                                     target="_blank"
                                                     rel="noopener noreferrer"
-                                                    className="btn btn-primary btn-sm"
+                                                    className="btn btn-ghost btn-sm"
                                                 >
                                                     Read on blog.productsway.com
                                                     <ExternalLinkIcon className="w-4 h-4 ml-1" />

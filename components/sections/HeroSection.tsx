@@ -33,6 +33,7 @@ export function HeroSection() {
                                 href={link.url}
                                 target="_blank"
                                 rel="noreferrer"
+                                variant={link.primary ? 'primary' : 'outline'}
                                 aria-label={link.ariaLabel}
                             >
                                 {link.name}

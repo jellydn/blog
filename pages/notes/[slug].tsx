@@ -76,7 +76,7 @@ export default function BlogTemplate({
                             <Link
                                 key={tag}
                                 href={`/notes/tag/${tag.toLowerCase()}`}
-                                className="badge badge-primary hover:opacity-80"
+                                className="badge badge-outline text-xs"
                             >
                                 {tag}
                             </Link>

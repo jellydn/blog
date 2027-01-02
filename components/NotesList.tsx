@@ -16,7 +16,6 @@ export function NotesList({ items, currentTag }: NotesListProps) {
         <ul className="space-y-4">
             {items.map((post) => {
                 const isVideo = isVideoPost(post);
-                const isTil = !isVideo && post.slug.startsWith('til-');
                 const href = isVideo
                     ? `/video/${post.slug}`
                     : `/notes/${post.slug}`;
@@ -30,9 +29,7 @@ export function NotesList({ items, currentTag }: NotesListProps) {
                             <div className="flex-1 min-w-0">
                                 <a
                                     href={href}
-                                    className={`font-semibold group-hover:text-primary transition-colors ${
-                                        isTil ? 'text-base-content/80' : ''
-                                    }`}
+                                    className="font-semibold group-hover:text-primary transition-colors"
                                 >
                                     {post.frontmatter.title}
                                 </a>
@@ -47,8 +44,8 @@ export function NotesList({ items, currentTag }: NotesListProps) {
                                             className={
                                                 currentTag &&
                                                 t.toLowerCase() === currentTag
-                                                    ? 'badge badge-primary'
-                                                    : 'badge'
+                                                    ? 'badge badge-primary text-xs'
+                                                    : 'badge badge-outline text-xs'
                                             }
                                             aria-label={`View posts tagged with ${t}`}
                                         >
