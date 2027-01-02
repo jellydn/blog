@@ -1,5 +1,13 @@
 [
     {
+        "slug": "hello-2027",
+        "title": "Hello 2027!",
+        "description": "Reflections and a New Chapter",
+        "date": "2027-01-01T12:11:53.816Z",
+        "tags": [],
+        "hero_image": "https://cdn.hashnode.com/uploads/covers/56ee654dbcca2d711e191e2a/454d7962-ede6-4280-850d-fa711b4890d5.jpg"
+    },
+    {
         "slug": "from-a-frustrated-kindle-owner-to-an-open-source-contributor",
         "title": "From a Frustrated Kindle Owner to an Open-Source Contributor",
         "description": "How I brought Verso to my eight-year-old Linux Kindle.",
