@@ -15,9 +15,8 @@ export function AboutSection() {
                             America.
                         </p>
                         <p className="text-lg leading-relaxed mt-4">
-                            At ACX I build blockchain carbon exchange platforms
-                            with TypeScript, Node.js, and React. This blog is
-                            where I write down what I learn along the way.
+                            This blog is where I write down what I learn along
+                            the way.
                         </p>
                     </div>
                 </div>

@@ -139,40 +139,6 @@ export function PlayIcon({ className = 'w-12 h-12', ...props }: IconProps) {
     );
 }
 
-export function CheckCircleIcon({
-    className = 'w-5 h-5',
-    ...props
-}: IconProps) {
-    return (
-        <svg
-            className={className}
-            viewBox="0 0 24 24"
-            fill="currentColor"
-            aria-label="Check"
-            {...props}
-        >
-            <title>Check</title>
-            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
-        </svg>
-    );
-}
-
-export function VSCodeIcon({ className = 'w-5 h-5', ...props }: IconProps) {
-    return (
-        <svg
-            className={className}
-            viewBox="0 0 24 24"
-            fill="currentColor"
-            aria-label="VS Code"
-            {...props}
-        >
-            <title>VS Code</title>
-            <path d="M8 3a3 3 0 00-3 3v2.25a3 3 0 003 3h2.25a3 3 0 003-3V6a3 3 0 00-3-3H8z" />
-            <path d="M8 21h8a3 3 0 003-3V6.75a3 3 0 00-3-3H8a3 3 0 00-3 3V18a3 3 0 003 3z" />
-        </svg>
-    );
-}
-
 export function ArrowLeftIcon({ className = 'w-4 h-4', ...props }: IconProps) {
     return (
         <svg

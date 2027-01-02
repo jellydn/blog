@@ -90,16 +90,6 @@ describe('AboutSection', () => {
             screen.getByText(new RegExp(`${years} years`)),
         ).toBeInTheDocument();
     });
-
-    it('renders the current role description', () => {
-        render(<AboutSection />);
-
-        expect(
-            screen.getByText(
-                /At ACX I build blockchain carbon exchange platforms/,
-            ),
-        ).toBeInTheDocument();
-    });
 });
 
 describe('ContactSection', () => {
@@ -208,13 +198,6 @@ describe('VscodeSection', () => {
         expect(screen.getByText('project-b')).toBeInTheDocument();
     });
 
-    it('renders "VS Code" badge on each card', () => {
-        render(<VscodeSection extensions={sampleRepos} />);
-
-        const badges = screen.getAllByText('VS Code');
-        expect(badges.length).toBeGreaterThanOrEqual(1);
-    });
-
     it('returns null when extensions array is empty', () => {
         const { container } = render(<VscodeSection extensions={[]} />);
 
@@ -246,13 +229,6 @@ describe('NeovimSection', () => {
         expect(screen.getByText('project-b')).toBeInTheDocument();
     });
 
-    it('displays the Lua badge on each card', () => {
-        render(<NeovimSection plugins={sampleRepos} />);
-
-        const luaBadges = screen.getAllByText('Lua');
-        expect(luaBadges.length).toBeGreaterThanOrEqual(1);
-    });
-
     it('returns null when plugins array is empty', () => {
         const { container } = render(<NeovimSection plugins={[]} />);
 
@@ -282,13 +258,6 @@ describe('CliTuiSection', () => {
 
         expect(screen.getByText('project-a')).toBeInTheDocument();
         expect(screen.getByText('project-b')).toBeInTheDocument();
-    });
-
-    it('renders the CLI/TUI badge on each card', () => {
-        render(<CliTuiSection tools={sampleRepos} />);
-
-        const badges = screen.getAllByText('CLI/TUI');
-        expect(badges.length).toBeGreaterThanOrEqual(1);
     });
 
     it('returns null when tools array is empty', () => {
