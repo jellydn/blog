@@ -595,7 +595,7 @@
                     "hacktoberfest",
                     "zed"
                 ],
-                "updated_at": "2026-12-31T20:45:03Z"
+                "updated_at": "2027-01-01T13:26:23Z"
             },
             {
                 "name": "typescript-tips",
@@ -752,7 +752,7 @@
                 "description": "Open Zed terminals inside tmux or zellij — port of vscode-mux to the Zed editor.",
                 "url": "https://github.com/jellydn/zed-codemux",
                 "homepage": "",
-                "stars": 18,
+                "stars": 17,
                 "forks": 1,
                 "language": "Rust",
                 "topics": [
@@ -761,7 +761,7 @@
                     "zed-extension",
                     "zellij"
                 ],
-                "updated_at": "2026-10-26T14:48:06Z"
+                "updated_at": "2027-01-01T16:32:02Z"
             },
             {
                 "name": "moleculer-typescript-template",
@@ -1615,22 +1615,26 @@
                 "updated_at": "2022-06-22T10:27:12Z"
             },
             {
-                "name": "my-xteink",
-                "full_name": "jellydn/my-xteink",
-                "description": "My XTEINK setup, firmware, configurations, experiments and lessons learned. #LearnInPublic",
-                "url": "https://github.com/jellydn/my-xteink",
+                "name": "bloom-retroshelf",
+                "full_name": "jellydn/bloom-retroshelf",
+                "description": "A RetroShelf play tracker for the Bloom custom firmware",
+                "url": "https://github.com/jellydn/bloom-retroshelf",
                 "homepage": "",
                 "stars": 1,
                 "forks": 0,
-                "language": "Rust",
-                "topics": [],
-                "updated_at": "2026-12-20T10:37:19Z"
+                "language": "Go",
+                "topics": [
+                    "bloom",
+                    "bloom-app",
+                    "retroshelf"
+                ],
+                "updated_at": "2027-01-02T04:23:48Z"
             },
             {
-                "name": "bloom-app-grout",
-                "full_name": "jellydn/bloom-app-grout",
+                "name": "bloom-grout",
+                "full_name": "jellydn/bloom-grout",
                 "description": "A RomM client for the Bloom custom firmware",
-                "url": "https://github.com/jellydn/bloom-app-grout",
+                "url": "https://github.com/jellydn/bloom-grout",
                 "homepage": "",
                 "stars": 1,
                 "forks": 0,
@@ -1641,7 +1645,19 @@
                     "romm",
                     "romm-client"
                 ],
-                "updated_at": "2026-12-16T04:00:12Z"
+                "updated_at": "2027-01-02T03:38:30Z"
+            },
+            {
+                "name": "my-xteink",
+                "full_name": "jellydn/my-xteink",
+                "description": "My XTEINK setup, firmware, configurations, experiments and lessons learned. #LearnInPublic",
+                "url": "https://github.com/jellydn/my-xteink",
+                "homepage": "",
+                "stars": 1,
+                "forks": 0,
+                "language": "Rust",
+                "topics": [],
+                "updated_at": "2026-12-20T10:37:19Z"
             },
             {
                 "name": "modern-python-2026-demo",
@@ -3065,7 +3081,7 @@
                 "url": "https://github.com/jellydn/hurl.nvim",
                 "homepage": "https://gyazo.com/19492e8b5366cec3f22d5fd97a63f37a",
                 "stars": 265,
-                "forks": 21,
+                "forks": 22,
                 "language": "Lua",
                 "topics": [
                     "hacktoberfest",
@@ -3483,7 +3499,7 @@
                 "url": "https://github.com/jellydn/next-app-starter",
                 "homepage": "https://next-app-starter.productsway.com",
                 "stars": 280,
-                "forks": 36,
+                "forks": 35,
                 "language": "TypeScript",
                 "topics": [
                     "biomejs",
