@@ -141,6 +141,7 @@ tests/       - Vitest test files (mirrors source structure)
 
 ## Development Notes
 
+- `pnpm build` uses webpack (`next build --webpack`). Turbopack adds an inline bootstrap script to every static page, and the strict CSP in `proxy.ts` blocks it, so pages never hydrate. `scripts/check-csp-inline-scripts.mts` checks this in CI.
 - Markdown files use raw-loader for direct import via webpack `require.context`
 - Image domains: `gyazo.com`, `cdn.hashnode.com`, `hashnode.com`, `i.ytimg.com`
 - Two active DaisyUI themes: `minimal` (light) and `dark` (with an unused `winter` theme)
