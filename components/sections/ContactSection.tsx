@@ -1,40 +1,5 @@
 import { Button } from 'components/Button';
-
-type SocialLink = {
-    name: string;
-    url: string;
-    ariaLabel: string;
-    primary?: boolean;
-};
-
-const socialLinks: SocialLink[] = [
-    {
-        name: 'Hire Me',
-        url: 'https://www.upwork.com/freelancers/~01b1a6f7c757b5ec48',
-        ariaLabel: 'Hire me on Upwork',
-        primary: true,
-    },
-    {
-        name: 'Email',
-        url: 'mailto:dung@productsway.com',
-        ariaLabel: 'Send me an email',
-    },
-    {
-        name: 'GitHub',
-        url: 'https://github.com/jellydn',
-        ariaLabel: 'View my GitHub profile',
-    },
-    {
-        name: 'Twitter',
-        url: 'https://twitter.com/jellydn',
-        ariaLabel: 'View my Twitter profile',
-    },
-    {
-        name: 'LinkedIn',
-        url: 'https://www.linkedin.com/in/dung-huynh-duc',
-        ariaLabel: 'View my LinkedIn profile',
-    },
-];
+import { contactLinks } from 'lib/contactLinks';
 
 export function ContactSection() {
     return (
@@ -48,16 +13,16 @@ export function ContactSection() {
                     wrote? Pick whichever channel works best for you.
                 </p>
                 <div className="flex justify-center gap-4 flex-wrap">
-                    {socialLinks.map((social) => (
+                    {contactLinks.map((link) => (
                         <Button
-                            key={social.name}
-                            href={social.url}
+                            key={link.name}
+                            href={link.url}
                             target="_blank"
                             rel="noreferrer"
-                            variant={social.primary ? 'primary' : 'outline'}
-                            aria-label={social.ariaLabel}
+                            variant={link.primary ? 'primary' : 'outline'}
+                            aria-label={link.ariaLabel}
                         >
-                            {social.name}
+                            {link.name}
                         </Button>
                     ))}
                 </div>

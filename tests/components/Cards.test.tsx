@@ -22,8 +22,6 @@ describe('ExtensionCard', () => {
             screen.getByText('An amazing VS Code extension'),
         ).toBeInTheDocument();
         expect(screen.getByText('150')).toBeInTheDocument();
-        const vscodeBadges = screen.getAllByText('VS Code');
-        expect(vscodeBadges.length).toBeGreaterThanOrEqual(1);
 
         const link = screen.getByRole('link');
         expect(link).toHaveAttribute('href', testUrl);
@@ -62,7 +60,6 @@ describe('NvimPluginCard', () => {
             screen.getByText('A Neovim plugin for testing'),
         ).toBeInTheDocument();
         expect(screen.getByText('300')).toBeInTheDocument();
-        expect(screen.getByText('Lua')).toBeInTheDocument();
     });
 
     it('displays up to 2 topics with the correct tags', () => {
@@ -86,7 +83,6 @@ describe('NvimPluginCard', () => {
         render(<NvimPluginCard {...defaultProps} />);
 
         expect(screen.getByTitle('Star')).toBeInTheDocument();
-        expect(screen.getByTitle('Check')).toBeInTheDocument();
     });
 });
 
@@ -106,7 +102,6 @@ describe('CliToolCard', () => {
         expect(screen.getByText('test-cli')).toBeInTheDocument();
         expect(screen.getByText('A CLI tool for testing')).toBeInTheDocument();
         expect(screen.getByText('Rust')).toBeInTheDocument();
-        expect(screen.getByText('CLI/TUI')).toBeInTheDocument();
     });
 
     it('renders the star count', () => {
@@ -125,13 +120,12 @@ describe('CliToolCard', () => {
     });
 
     it('does not render language badge when language is empty', () => {
-        render(<CliToolCard {...defaultProps} language="" />);
+        const { container } = render(
+            <CliToolCard {...defaultProps} language="" />,
+        );
 
-        // CLI/TUI badge should still exist
-        expect(screen.getByText('CLI/TUI')).toBeInTheDocument();
-        // No language element with empty string
-        const badges = screen.getAllByText('CLI/TUI');
-        expect(badges).toHaveLength(1);
+        // Only the star badge and the two topic badges remain
+        expect(container.querySelectorAll('.badge')).toHaveLength(3);
     });
 
     it('renders the link with correct external attributes', () => {

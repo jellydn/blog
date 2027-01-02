@@ -40,7 +40,6 @@ export function CliToolCard({
                             {language}
                         </span>
                     )}
-                    <span className="badge badge-outline text-xs">CLI/TUI</span>
                     {topics.slice(0, 2).map((topic) => (
                         <span
                             key={topic}

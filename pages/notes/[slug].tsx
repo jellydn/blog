@@ -1,4 +1,3 @@
-import { Badge, isTil } from 'components/Badge';
 import { ArrowLeftIcon } from 'components/Icons';
 import Layout from 'components/Layout';
 import matter from 'gray-matter';
@@ -42,8 +41,6 @@ export default function BlogTemplate({
         });
     }, []);
 
-    const til = isTil(slug);
-
     return (
         <Layout siteTitle={siteTitle}>
             {generateNextSeo(
@@ -75,7 +72,6 @@ export default function BlogTemplate({
                 {/* Article Header */}
                 <header className="container mx-auto px-4 py-12 max-w-4xl">
                     <div className="flex items-center gap-3 mb-4">
-                        {til && <Badge variant="til">TIL</Badge>}
                         {frontmatter.tag?.map((tag: string) => (
                             <Link
                                 key={tag}

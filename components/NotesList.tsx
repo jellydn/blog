@@ -1,4 +1,3 @@
-import { Badge, getCategory, getCategoryLabel } from 'components/Badge';
 import type { BlogPost, VideoPost } from 'lib/types';
 import { formatDate } from 'lib/utils/date';
 import Link from 'next/link';
@@ -39,9 +38,6 @@ export function NotesList({ items, currentTag }: NotesListProps) {
                                 </a>
                             </div>
                             <div className="flex items-center gap-2 flex-wrap">
-                                <Badge variant={getCategory(post.slug)}>
-                                    {getCategoryLabel(getCategory(post.slug))}
-                                </Badge>
                                 {post.frontmatter.tag
                                     ?.slice(0, 2)
                                     ?.map((t: string) => (
