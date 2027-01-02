@@ -41,3 +41,6 @@ jobs:
 
       - name: Build
         run: pnpm build
+
+      - name: Check CSP allows inline scripts
+        run: node scripts/check-csp-inline-scripts.mts
