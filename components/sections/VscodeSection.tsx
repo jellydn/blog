@@ -26,6 +26,7 @@ export function VscodeSection({ extensions }: VscodeSectionProps) {
                         href="https://marketplace.visualstudio.com/publishers/jellydn"
                         target="_blank"
                         rel="noreferrer"
+                        variant="outline"
                         aria-label="View all my VS Code extensions"
                     >
                         View All Extensions

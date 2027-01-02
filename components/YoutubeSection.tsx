@@ -120,7 +120,7 @@ export function YoutubeSection({ fallbackVideos }: YoutubeSectionProps) {
                         href="https://www.youtube.com/c/ITManVietnam"
                         target="_blank"
                         rel="noreferrer"
-                        className="btn btn-primary"
+                        className="btn btn-outline"
                     >
                         Subscribe on YouTube
                     </a>

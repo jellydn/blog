@@ -23,6 +23,7 @@ export function ProjectsSection({ projects }: ProjectsSectionProps) {
                         href="https://github.com/jellydn?tab=repositories"
                         target="_blank"
                         rel="noreferrer"
+                        variant="outline"
                         aria-label="View all my repositories on GitHub"
                     >
                         View All Projects
@@ -42,16 +43,17 @@ export function ProjectsSection({ projects }: ProjectsSectionProps) {
                                     <h3 className="card-title text-xl font-semibold">
                                         {project.name}
                                     </h3>
-                                    <div className="badge badge-primary gap-1">
-                                        <RepoStars stars={project.stars} />
-                                    </div>
+                                    <RepoStars
+                                        stars={project.stars}
+                                        className="shrink-0 text-xs text-base-content/60"
+                                    />
                                 </div>
                                 <p className="text-sm text-base-content/70 line-clamp-2 mb-4">
                                     {project.description}
                                 </p>
                                 <div className="flex flex-wrap gap-2">
                                     {project.language && (
-                                        <span className="badge badge-ghost text-xs">
+                                        <span className="badge badge-outline text-xs">
                                             {project.language}
                                         </span>
                                     )}

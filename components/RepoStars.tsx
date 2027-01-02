@@ -15,7 +15,7 @@ import { StarIcon } from 'components/Icons';
 export function RepoStars({ stars, className = '' }: RepoStarsProps) {
     return (
         <span className={`inline-flex items-center gap-1 ${className}`}>
-            <StarIcon className="w-4 h-4 text-yellow-500" />
+            <StarIcon className="w-3.5 h-3.5" />
             <span className="font-medium">{formatStars(stars)}</span>
         </span>
     );

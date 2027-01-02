@@ -27,16 +27,17 @@ export function CliToolCard({
             <div className="card-body">
                 <div className="flex justify-between items-start mb-2">
                     <h3 className="card-title text-xl font-semibold">{name}</h3>
-                    <div className="badge badge-primary gap-1">
-                        <RepoStars stars={stars} />
-                    </div>
+                    <RepoStars
+                        stars={stars}
+                        className="shrink-0 text-xs text-base-content/60"
+                    />
                 </div>
                 <p className="text-sm text-base-content/70 line-clamp-2 mb-4">
                     {description}
                 </p>
                 <div className="flex flex-wrap gap-2">
                     {language && (
-                        <span className="badge badge-ghost text-xs">
+                        <span className="badge badge-outline text-xs">
                             {language}
                         </span>
                     )}

@@ -26,6 +26,7 @@ export function NeovimSection({ plugins }: NeovimSectionProps) {
                         href="https://github.com/jellydn?tab=repositories&q=nvim"
                         target="_blank"
                         rel="noreferrer"
+                        variant="outline"
                         aria-label="View all my Neovim plugins"
                     >
                         View All Plugins
